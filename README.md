@@ -4,10 +4,10 @@ I'm a second-year Computer Science student at the **University of Toronto**, pas
 
 ## 🚀 Highlights
 
-- **Incoming Data Engineer Intern @ TD Bank** — Winter 2027
-- **Previously @ S&C Electric** — Data Engineering
-- **Hack the Valley 2026 Winner** — 3rd Overall & 1st Place, School of Cities Track
-- **Co-Founder & Lead Developer @ MiniAI**
+- **Incoming Data Engineer Intern @ TD Bank**
+- **Prev Data Engineer Intern @ S&C Electric**
+- **Hack the Valley 11 2x Winner**
+- **Co-Founder @ MiniAI**
 
 ## 🛠️ Technologies
 
