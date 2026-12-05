@@ -2,14 +2,14 @@
 
 I'm a Computer Science student at the **University of Toronto St. George**, passionate about building scalable data pipelines, cloud infrastructure, full-stack applications, and autonomous robotic systems.
 
-## 🚀 Highlights
+## Highlights
 
 - **Incoming Data Engineer Intern @ TD Bank**
 - **Prev Data Engineer Intern @ S&C Electric**
 - **Hack the Valley 11 2x Winner**
 - **Co-Founder @ MiniAI**
 
-## 🛠️ Technologies
+## Technologies
 
 ### Languages
 
