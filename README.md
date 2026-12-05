@@ -53,8 +53,8 @@ I'm a Computer Science student at the **University of Toronto St. George**, pass
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-## 📫 Connect With Me
+## Connect With Me
 
-- 🌐 **Portfolio:** [vedantkansara.com](https://vedantkansara.com)
-- 💼 **LinkedIn:** [Vedant Kansara](https://linkedin.com/in/vedant-kansara-381330221/)
-- 📧 **Email:** vedant.kansara@mail.utoronto.ca
+- **Portfolio:** [vedantkansara.com](https://vedantkansara.com)
+- **LinkedIn:** [Vedant Kansara](https://linkedin.com/in/vedant-kansara-381330221/)
+- **Email:** vedant.kansara@mail.utoronto.ca
