@@ -1,4 +1,4 @@
-# Hey, I'm Vedant!
+# Hey, I'm Vedant.
 
 I'm a Computer Science student at the **University of Toronto St. George**, passionate about building scalable data pipelines, cloud infrastructure, full-stack applications, and autonomous robotic systems.
 
