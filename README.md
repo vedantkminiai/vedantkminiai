@@ -6,7 +6,7 @@ I'm a Computer Science student at the **University of Toronto St. George**, pass
 
 - **Incoming Data Engineer Intern @ TD Bank**
 - **Prev Data Engineer Intern @ S&C Electric**
-- **Hack the Valley 11 2x Winner**
+- **Hack the Valley 11 Winner**
 - **Co-Founder @ MiniAI**
 
 ## Technologies
